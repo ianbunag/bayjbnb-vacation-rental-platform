@@ -95,7 +95,7 @@ To adhere to the principle of least privilege, generate a scoped **Fine-Grained 
    - **Resource owner**: `ianbunag`
 4. Under **Repository access**:
    - Select **Only select repositories**.
-   - Choose: `cmpe-202-software-systems-engineering-project`.
+   - Choose: `bayjbnb-vacation-rental-platform`.
 
 ### Step 2: Grant Minimal Permissions
 Under **Repository permissions**, configure only:
