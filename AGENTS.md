@@ -13,7 +13,7 @@
 
 ## GitHub MCP Server Scrum Management & Project Tracking
 
-- **Tasks Repository**: [https://github.com/ianbunag/cmpe-202-software-systems-engineering-project-tasks](https://github.com/ianbunag/cmpe-202-software-systems-engineering-project-tasks)
+- **Tasks Repository**: [https://github.com/ianbunag/bayjbnb-vacation-rental-platform-tasks](https://github.com/ianbunag/bayjbnb-vacation-rental-platform-tasks)
 - **GitHub Project Board**: [https://github.com/users/ianbunag/projects/4](https://github.com/users/ianbunag/projects/4)
   - Current Sprint View: [https://github.com/users/ianbunag/projects/4/views/9](https://github.com/users/ianbunag/projects/4/views/9)
   - Sprint #1 View: [https://github.com/users/ianbunag/projects/4/views/2](https://github.com/users/ianbunag/projects/4/views/2)

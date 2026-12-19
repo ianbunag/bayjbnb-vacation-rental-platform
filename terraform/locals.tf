@@ -1,7 +1,7 @@
 locals {
   slug                   = "bayjbnb"
   domain                 = "${local.slug}.${var.root_domain}"
-  github_repository_name = "cmpe-202-software-systems-engineering-project"
+  github_repository_name = "bayjbnb-vacation-rental-platform"
   git_repository         = "git@github.com:ianbunag/${local.github_repository_name}.git"
 
   # Staging variables.
